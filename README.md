@@ -1,0 +1,1 @@
+couponlyv2-adminvendor
